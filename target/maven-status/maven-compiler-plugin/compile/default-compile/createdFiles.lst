@@ -1,0 +1,4 @@
+com\casestudy\service\InventoryService.class
+com\casestudy\CaseStudyApplication.class
+com\casestudy\model\Product.class
+com\casestudy\repository\ProductRepository.class
